@@ -105,7 +105,7 @@ export const dlChannels: CommonBtn[] = [
   },
   {
     label: "下载渠道 1",
-    details: ".ZIP压缩包，下载完成后解压安装软件",
+    details: "支持Windows 7及以上操作系统，下载后解压ZIP文件",
     href: "https://gitcode.com/czhaozm/czzm/releases/download/jszk/JSZK.zip",
     iconSvg: `<img src="/logos/download2.png" class="w-[40px] h-[40px] object-contain"/>`,
     itemColor: "var(--black-text)",
@@ -115,7 +115,7 @@ export const dlChannels: CommonBtn[] = [
   },
   {
     label: "下载渠道 2",
-    details: ".ZIP压缩包，下载完成后解压安装软件",
+    details: "支持Windows 7及以上操作系统，下载后解压ZIP文件",
     href: "https://gitee.com/czhaozm/czzm/releases/download/jszk/JSZK.zip",
     iconSvg: `<img src="/logos/download3.png" class="w-[40px] h-[40px] object-contain"/>`,
     itemColor: "var(--black-text)",
